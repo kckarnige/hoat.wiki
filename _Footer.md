@@ -1,1 +1,1 @@
-![LOGO](https://i.imgur.com/ab3K4Vy.png?1)
+[Home](https://github.com/kayos156/BoundFight/wiki/Wiki) [About](https://github.com/kayos156/BoundFight/wiki/About)
